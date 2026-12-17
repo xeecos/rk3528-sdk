@@ -15,6 +15,7 @@
 | [08-Wiki流程对照.md](08-Wiki流程对照.md) | 官方 Wiki 每条命令 → 本工具命令逐条对应 |
 | [09-WSL2构建指南.md](09-WSL2构建指南.md) | Windows / WSL2 安装、磁盘规划、ext4 路径、loop 设备、烧录回 Windows 侧 |
 | [10-W132D主线Linux.md](10-W132D主线Linux.md) | 路线 D：ZTE W132D 主线内核 + Armbian，与 BSP 的边界、构建、USB 刷写、硬件限制 |
+| [11-Windows-WSL2-W132D环境搭建.md](11-Windows-WSL2-W132D环境搭建.md) | Windows + WSL2 上配 W132D 开发环境：Python 3.12、Docker 镜像加速/代理、验收记录与遗留问题 |
 
 总览与版本矩阵见仓库根目录的 [README.md](../README.md)。
 
