@@ -1,0 +1,5 @@
+# 统一使用 LF 换行。
+# Windows 上若 core.autocrlf=true，检出会把脚本变成 CRLF，shebang 成了
+# "#!/usr/bin/env bash\r"，在 WSL2 / Ubuntu 下直接报：
+#   /usr/bin/env: 'bash\r': No such file or directory
+* text=auto eol=lf
